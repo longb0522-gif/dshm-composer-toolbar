@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "输入卡工具行排版",
+    "description": "整理输入框下方的工具行：紧凑 6px 换行、提问引导收敛为圆点+齿轮，并把提取表格 / 扫描文档 / AgentTeams 收进 + 菜单。适用于 DSHM 手机端窄屏。",
+    "detail": "docs/DETAIL.md"
+  }
+}

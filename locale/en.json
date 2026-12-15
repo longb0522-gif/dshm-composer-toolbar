@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Composer toolbar layout",
+    "description": "Tidies the composer toolbar into a compact 6px wrapping row, collapses the guidance toggle to a dot plus gear, and moves Extract table / Scan document / AgentTeams into the + menu. Built for DSHM phone widths.",
+    "detail": "docs/DETAIL.md"
+  }
+}
